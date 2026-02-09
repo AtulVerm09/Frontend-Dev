@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif;}
+    body {background: #f5f5f5; color: #333; line-height: 1.6;}
+    header {background: #222; color: #fff; padding: 20px 0; text-align: center;}
+    header h1 {font-size: 2.2rem;}
+    header p {font-size: 1.1rem; color: #bbb;}
+    nav {background: #333; padding: 10px 0; text-align: center;}
+    nav a {color: #fff; margin: 0 15px; text-decoration: none; font-size: 1rem;}
+    nav a:hover {color: #00adb5;}
+    section {padding: 40px 20px; max-width: 1000px; margin: auto;}
+    h2 {margin-bottom: 20px; color: #00adb5; text-align: center;}
+    .about, .projects, .contact {margin-bottom: 50px;}
+    .about p {text-align: center; font-size: 1.1rem;}
+    .projects-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;}
+    .project-card {background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s;}
+    .project-card:hover {transform: translateY(-5px);}
+    .project-card h3 {margin-bottom: 10px;}
+    .project-card a {display: inline-block; margin-top: 10px; color: #00adb5; text-decoration: none;}
+    .contact p {text-align: center; font-size: 1.1rem;}
+    footer {background: #222; color: #fff; text-align: center; padding: 15px; margin-top: 30px;}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Your Name</h1>
+    <p>Full-Stack Web Developer | Problem Solver | Tech Enthusiast</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a passionate web developer skilled in HTML, CSS, JavaScript, React, Node.js, and MongoDB. I love building interactive and responsive web applications.</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Shopping Website</h3>
+        <p>An e-commerce platform with cart and checkout functionality.</p>
+        <a href="#">🔗 Live Demo</a> | <a href="#">💻 GitHub</a>
+      </div>
+      <div class="project-card">
+        <h3>Blog Platform</h3>
+        <p>A blog app with user authentication and CRUD features.</p>
+        <a href="#">🔗 Live Demo</a> | <a href="#">💻 GitHub</a>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio website showcasing my projects and skills.</p>
+        <a href="#">🔗 Live Demo</a> | <a href="#">💻 GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    <p>GitHub: <a href="https://github.com/yourgithub" target="_blank">github.com/yourgithub</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/yourlinkedin" target="_blank">linkedin.com/in/yourlinkedin</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Name | Built with ❤️</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,1 @@
+alert("Welcome to Atul's First Website")
